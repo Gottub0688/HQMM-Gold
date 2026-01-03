@@ -1,0 +1,98 @@
+{
+  "data_dir": "C:\\vscode\\gold_quant_framework\\gold_quant_framework\\{data,models,strategies,utils,configs,notebooks,logs,checkpoints}",
+  "pattern": "DAT_MT_XAUUSD_M1_*.csv",
+  "csv": "",
+  "out_dir": "out_hqmm_xau_GRID",
+  "resample_tf": "1D",
+  "window": 60,
+  "gmm_components": 5,
+  "zscore_delta": true,
+  "train_ratio": 0.7,
+  "obs_dim": 6,
+  "rho_dim": 4,
+  "epochs": 600,
+  "lr": 0.02,
+  "seed": 22842,
+  "horizon": 5,
+  "weight_mode": "differential",
+  "use_dynamic_threshold": true,
+  "hyst_pos_quantile": 0.55,
+  "hyst_neg_quantile": 0.45,
+  "hyst_pos": 0.02,
+  "hyst_neg": -0.02,
+  "min_hold": 5,
+  "prob_ema_span": 20,
+  "score_ema_span": 10,
+  "score_clip_q": 0.98,
+  "score_scale": "tanh",
+  "zero_mean_score": false,
+  "rolling_normalize": true,
+  "rolling_window": 20,
+  "reverse_signal": false,
+  "use_trend_filter": true,
+  "trend_ma_period": 120,
+  "trend_mode": "filter",
+  "ic": 1000000.0,
+  "enable_grid_search": true,
+  "grid_runs_subdir": "grid_runs",
+  "grid_rank_by": "final_return",
+  "grid_max_combos": 999999,
+  "grid_early_skip_if_error": true,
+  "grid": {
+    "window": [
+      30,
+      60
+    ],
+    "gmm_components": [
+      5
+    ],
+    "rho_dim": [
+      4
+    ],
+    "epochs": [
+      600
+    ],
+    "lr": [
+      0.02
+    ],
+    "horizon": [
+      5
+    ],
+    "prob_ema_span": [
+      10,
+      20,
+      60
+    ],
+    "score_ema_span": [
+      10,
+      20,
+      60
+    ],
+    "rolling_window": [
+      10,
+      20,
+      30
+    ],
+    "min_hold": [
+      5
+    ],
+    "trend_ma_period": [
+      30,
+      60,
+      120
+    ],
+    "reverse_signal": [
+      true,
+      false
+    ],
+    "trend_mode": [
+      "filter"
+    ],
+    "hyst_pos_quantile": [
+      0.55
+    ],
+    "hyst_neg_quantile": [
+      0.45
+    ]
+  }
+}
